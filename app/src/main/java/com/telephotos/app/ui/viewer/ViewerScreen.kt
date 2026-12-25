@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.Download
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -30,7 +29,7 @@ fun ViewerScreen(mediaId: Long, onBack: () -> Unit) {
                 },
                 actions = {
                     IconButton(onClick = { /* Download logic */ }) {
-                        Icon(Download, contentDescription = "Download")
+                        Icon(Icons.Default.Download, contentDescription = "Download")
                     }
                     IconButton(onClick = { /* Delete logic */ }) {
                         Icon(Icons.Default.Delete, contentDescription = "Delete from Cloud")
