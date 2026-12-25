@@ -91,7 +91,6 @@ fun GalleryScreen(
     }
 }
 
-@Composable
 private fun GridItemSpan(maxCurrentLineSpan: Int): androidx.compose.foundation.lazy.grid.GridItemSpan {
     return androidx.compose.foundation.lazy.grid.GridItemSpan(maxCurrentLineSpan)
 }

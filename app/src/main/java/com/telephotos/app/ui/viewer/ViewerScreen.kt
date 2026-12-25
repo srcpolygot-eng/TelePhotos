@@ -30,7 +30,7 @@ fun ViewerScreen(mediaId: Long, onBack: () -> Unit) {
                 },
                 actions = {
                     IconButton(onClick = { /* Download logic */ }) {
-                        Icon(Icons.Default.Download, contentDescription = "Download")
+                        Icon(Download, contentDescription = "Download")
                     }
                     IconButton(onClick = { /* Delete logic */ }) {
                         Icon(Icons.Default.Delete, contentDescription = "Delete from Cloud")
