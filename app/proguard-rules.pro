@@ -1,0 +1,2 @@
+-keep class com.telephotos.app.data.telegram.** { *; }
+-keepattributes Signature, *Annotation*
